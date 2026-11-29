@@ -1,15 +1,15 @@
 {
   "code_version": "0.1.0+norm1",
   "count": 1329,
-  "dataset_digest": "sha256:8ded11391d226d058dd8ed47f011faff9373b35c3ebc24ac9437b96c6bd962e2",
+  "dataset_digest": "sha256:2458db523dfb5e6343377d5eda44ae3da0e48eaccfac665aaeeff09242491c91",
   "files": {
     "anime.txt": {
       "bytes": 39971,
       "digest": "sha256:65373014709000855c8ca087b68506c4f79d51b914d33d272c29b90570ad1d23"
     },
     "common.txt": {
-      "bytes": 7728,
-      "digest": "sha256:d8b0bdfd55fd46558273b1f98b83ac332872ad018cd6a9eadf035317d86d0c3b"
+      "bytes": 7727,
+      "digest": "sha256:872e519e5d0a55377899e88746feb0be7aba2a0a5c3e31f70184b1da7b0b2e09"
     },
     "foss.txt": {
       "bytes": 0,
@@ -21,27 +21,27 @@
     },
     "report.md": {
       "bytes": 7507,
-      "digest": "sha256:c24e90fc87f785c59233bdd6904b4f213a90503f44c000253e8c7fb399151411"
+      "digest": "sha256:58be4a44431619a1bb680f6ecf3179bcd0ffede3524e905ee4794d0f085bf418"
     },
     "stable.txt": {
       "bytes": 5279,
       "digest": "sha256:f861be6b65b31fdeeae458a9ccceb064b3021c136da0158f742a6f97b58dde30"
     },
     "trackers_all.csv": {
-      "bytes": 281745,
-      "digest": "sha256:b137fd99d3c3a2d7d71e127eb84bafe98aee63e519b43586664cbba138fa8b86"
+      "bytes": 281777,
+      "digest": "sha256:0c7acf5ace3a2dab53742fc2f5e90be92c8ee94fa4fe7ce24b8f119bb65d393c"
     },
     "trackers_all.json": {
-      "bytes": 859494,
-      "digest": "sha256:234077d5b4344431f2f02b14b8ffeece46c0febdf40fdde05ad0ab74b35efece"
+      "bytes": 859524,
+      "digest": "sha256:f3e708297788795a6765fc03997e2b8026270c7cf4aed61d41438a1eec8d0267"
     },
     "trackers_all.txt": {
       "bytes": 50353,
       "digest": "sha256:7457a952e882b4c69c246f525ce2c3af686c11c7e400ace61b8861b10280dbc3"
     }
   },
-  "generated_at": "2026-11-29T01:53:20Z",
-  "newest_observation": "2026-11-29T01:52:19Z",
+  "generated_at": "2026-11-29T11:30:00Z",
+  "newest_observation": "2026-11-29T11:28:57Z",
   "normalization_version": 1,
   "publish_interval_seconds": 10800,
   "schema": "schema.md, published beside this file",

@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-11-29T01:53:20Z
+generated_at: 2026-11-29T11:30:00Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -80,12 +80,12 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 57714 across 1283 tracker(s)
+- health observations: 57900 across 1283 tracker(s)
 - never observed:      46
-- health states:       {'degraded': 31, 'live': 192, 'unknown': 1005, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 200, 'dns': 380, 'no_usable_address': 11, 'none': 381, 'protocol_valid': 70, 'tracker_semantic': 125, 'transport_response': 116}
+- health states:       {'degraded': 33, 'live': 192, 'unknown': 1003, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 200, 'dns': 380, 'no_usable_address': 11, 'none': 380, 'protocol_valid': 70, 'tracker_semantic': 125, 'transport_response': 117}
 - observation depth:   median 46, deepest 51
-- sustained failures:  1010 (3+ observations, none successful)
+- sustained failures:  1009 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
 dead needs 3 observations of one tracker and the state machine is
