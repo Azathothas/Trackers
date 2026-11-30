@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-11-29T19:55:56Z
+generated_at: 2026-11-30T02:26:59Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -21,7 +21,7 @@ accepted data for it stands (RULES 3.10).
 
 - accepted trackers: 1329
 - rejected lines:    3
-- duplicates removed: 609 (248 removed)
+- duplicates removed: 611 (250 removed)
 
 ### Transport
 
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 58088 across 1283 tracker(s)
+- health observations: 58279 across 1283 tracker(s)
 - never observed:      46
-- health states:       {'degraded': 36, 'live': 188, 'unknown': 1004, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 201, 'dns': 382, 'no_usable_address': 11, 'none': 379, 'protocol_valid': 69, 'tracker_semantic': 122, 'transport_response': 119}
-- observation depth:   median 47, deepest 51
+- health states:       {'degraded': 36, 'live': 187, 'unknown': 1005, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 200, 'dns': 379, 'no_usable_address': 11, 'none': 381, 'protocol_valid': 68, 'tracker_semantic': 122, 'transport_response': 122}
+- observation depth:   median 47, deepest 52
 - sustained failures:  1009 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 191
+### common.txt -- 189
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  132 from the other categories and 59 more that measured live
+- why:  130 from the other categories and 59 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -158,7 +158,7 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: the maintainer's manual list, in their order, deduplicated against itself, never sorted and never ranked
 - why:  no input file exists yet (T-106); the renderer that preserves manual order is implemented and tested
 
-### stable.txt -- 132
+### stable.txt -- 130
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  132 qualified; deepest history is 51
+- why:  130 qualified; deepest history is 52
