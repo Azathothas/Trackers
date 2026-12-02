@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-01T05:31:37Z
+generated_at: 2026-12-02T01:12:04Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -21,7 +21,7 @@ accepted data for it stands (RULES 3.10).
 
 - accepted trackers: 1329
 - rejected lines:    3
-- duplicates removed: 619 (258 removed)
+- duplicates removed: 621 (260 removed)
 
 ### Transport
 
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 58633 across 1283 tracker(s)
+- health observations: 58819 across 1283 tracker(s)
 - never observed:      46
-- health states:       {'degraded': 35, 'live': 193, 'unknown': 1000, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 196, 'dns': 377, 'no_usable_address': 11, 'none': 382, 'protocol_valid': 70, 'tracker_semantic': 126, 'transport_response': 121}
-- observation depth:   median 47, deepest 52
+- health states:       {'degraded': 36, 'live': 190, 'unknown': 1002, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 198, 'dns': 376, 'no_usable_address': 11, 'none': 382, 'protocol_valid': 69, 'tracker_semantic': 124, 'transport_response': 123}
+- observation depth:   median 47, deepest 53
 - sustained failures:  1009 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 195
+### common.txt -- 193
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  130 from the other categories and 65 more that measured live
+- why:  130 from the other categories and 63 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -161,4 +161,4 @@ matched nothing or the evidence it needs does not exist yet.
 ### stable.txt -- 130
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  130 qualified; deepest history is 52
+- why:  130 qualified; deepest history is 53
