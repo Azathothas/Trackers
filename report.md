@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-02T01:12:04Z
+generated_at: 2026-12-03T01:36:39Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,25 +19,25 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1329
+- accepted trackers: 1328
 - rejected lines:    3
-- duplicates removed: 621 (260 removed)
+- duplicates removed: 624 (263 removed)
 
 ### Transport
 
 - http: 703
 - https: 244
-- udp: 372
+- udp: 371
 - wss: 10
 
 ### Network
 
-- clearnet: 1316
+- clearnet: 1315
 - i2p: 13
 
 ### Measurability
 
-- measurable from this vantage: 1306
+- measurable from this vantage: 1305
 - unmeasurable:                 23
 
 An unmeasurable tracker is one this vantage cannot reach at all
@@ -80,12 +80,12 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 58819 across 1283 tracker(s)
+- health observations: 58959 across 1282 tracker(s)
 - never observed:      46
-- health states:       {'degraded': 36, 'live': 190, 'unknown': 1002, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 198, 'dns': 376, 'no_usable_address': 11, 'none': 382, 'protocol_valid': 69, 'tracker_semantic': 124, 'transport_response': 123}
+- health states:       {'degraded': 31, 'live': 190, 'unknown': 1006, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 196, 'dns': 381, 'no_usable_address': 11, 'none': 383, 'protocol_valid': 69, 'tracker_semantic': 124, 'transport_response': 118}
 - observation depth:   median 47, deepest 53
-- sustained failures:  1009 (3+ observations, none successful)
+- sustained failures:  1006 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
 dead needs 3 observations of one tracker and the state machine is
