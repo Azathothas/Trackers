@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-04T14:20:19Z
+generated_at: 2026-12-04T22:19:48Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 59330 across 1282 tracker(s)
+- health observations: 59498 across 1282 tracker(s)
 - never observed:      47
-- health states:       {'degraded': 31, 'live': 193, 'unknown': 1003, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 195, 'dns': 379, 'no_usable_address': 11, 'none': 384, 'protocol_valid': 70, 'tracker_semantic': 126, 'transport_response': 117}
+- health states:       {'degraded': 33, 'live': 194, 'unknown': 1000, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 195, 'dns': 376, 'no_usable_address': 11, 'none': 383, 'protocol_valid': 71, 'tracker_semantic': 126, 'transport_response': 120}
 - observation depth:   median 48, deepest 53
 - sustained failures:  1006 (3+ observations, none successful)
 
@@ -146,7 +146,7 @@ matched nothing or the evidence it needs does not exist yet.
 ### common.txt -- 196
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  130 from the other categories and 66 more that measured live
+- why:  129 from the other categories and 67 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -158,7 +158,7 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: the maintainer's manual list, in their order, deduplicated against itself, never sorted and never ranked
 - why:  no input file exists yet (T-106); the renderer that preserves manual order is implemented and tested
 
-### stable.txt -- 130
+### stable.txt -- 129
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  130 qualified; deepest history is 53
+- why:  129 qualified; deepest history is 53
