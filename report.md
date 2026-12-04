@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-03T01:36:39Z
+generated_at: 2026-12-04T03:54:45Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,25 +19,25 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1328
+- accepted trackers: 1329
 - rejected lines:    3
-- duplicates removed: 624 (263 removed)
+- duplicates removed: 623 (262 removed)
 
 ### Transport
 
 - http: 703
 - https: 244
-- udp: 371
+- udp: 372
 - wss: 10
 
 ### Network
 
-- clearnet: 1315
+- clearnet: 1316
 - i2p: 13
 
 ### Measurability
 
-- measurable from this vantage: 1305
+- measurable from this vantage: 1306
 - unmeasurable:                 23
 
 An unmeasurable tracker is one this vantage cannot reach at all
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 58959 across 1282 tracker(s)
-- never observed:      46
-- health states:       {'degraded': 31, 'live': 190, 'unknown': 1006, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 196, 'dns': 381, 'no_usable_address': 11, 'none': 383, 'protocol_valid': 69, 'tracker_semantic': 124, 'transport_response': 118}
-- observation depth:   median 47, deepest 53
+- health observations: 59147 across 1282 tracker(s)
+- never observed:      47
+- health states:       {'degraded': 31, 'live': 192, 'unknown': 1004, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 197, 'dns': 378, 'no_usable_address': 11, 'none': 384, 'protocol_valid': 68, 'tracker_semantic': 127, 'transport_response': 117}
+- observation depth:   median 48, deepest 53
 - sustained failures:  1006 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 193
+### common.txt -- 195
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  130 from the other categories and 63 more that measured live
+- why:  130 from the other categories and 65 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
