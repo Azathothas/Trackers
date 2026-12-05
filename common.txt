@@ -40,7 +40,6 @@ http://proaudiotorrents.org/announce.php
 http://proaudiotorrents.org:80/announce.php
 http://retracker.spark-rostov.ru/announce
 http://retracker01-msk-virt.corbina.net:80/announce
-http://seeders-paradise.org/announce
 http://sukebei.tracker.wf:8888/announce
 http://t.nyaatracker.com/announce
 http://t.nyaatracker.com:80/announce
@@ -159,6 +158,7 @@ udp://seedpeer.net:6969/announce
 udp://su-data.com:6969/announce
 udp://t.overflow.biz:6969/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
+udp://torrentclub.space:6969/announce
 udp://torrents.artixlinux.org:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.anirena.com:80/announce
