@@ -31,12 +31,10 @@ http://ehtracker.org/1226599/1080494xo5eXcwFOBq/announce
 http://ehtracker.org/2496841/announce
 http://ehtracker.org/2541477/announce
 http://ehtracker.org/2566145/1159106xUfsJkT9Btg/announce
-http://h4.trakx.nibba.trade/announce
 http://nyaa.tracker.wf:7777/announce
 http://open.touki.ru/announce
 http://open.touki.ru/announce.php
 http://open.touki.ru:80/announce.php
-http://open.trackerlist.xyz:80/announce
 http://opentrackr.org:1337/announce
 http://proaudiotorrents.org/announce.php
 http://proaudiotorrents.org:80/announce.php
@@ -111,6 +109,7 @@ https://1337.abcvg.info:443/announce
 https://bt.beatrice-raws.org/announce
 https://open.ftorrent.com:443/announce
 https://t.213891.xyz:443/announce
+https://t1.hloli.org/announce
 https://t1.hloli.org:443/announce
 https://torrent.ubuntu.com:443/announce
 https://tr.nyacat.pw/announce
@@ -161,7 +160,6 @@ udp://su-data.com:6969/announce
 udp://t.overflow.biz:6969/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
 udp://torrents.artixlinux.org:6969/announce
-udp://tr3.ysagin.top:2715/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.anirena.com:80/announce
 udp://tracker-udp.gbitt.info:80/announce
@@ -197,3 +195,4 @@ udp://tracker2.dler.com:80/announce
 udp://tracker2.dler.org:80/announce
 udp://tracker3.itzmx.com:6961/announce
 udp://v2.iperson.xyz:6969/announce
+udp://whybother.torrentonline.cc:42069/announce
