@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-05T23:50:46Z
+generated_at: 2026-12-06T05:49:33Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -21,7 +21,7 @@ accepted data for it stands (RULES 3.10).
 
 - accepted trackers: 1333
 - rejected lines:    3
-- duplicates removed: 622 (261 removed)
+- duplicates removed: 625 (264 removed)
 
 ### Transport
 
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 60104 across 1283 tracker(s)
+- health observations: 60296 across 1283 tracker(s)
 - never observed:      50
-- health states:       {'degraded': 34, 'live': 195, 'unknown': 999, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 198, 'dns': 369, 'no_usable_address': 11, 'none': 381, 'protocol_valid': 72, 'tracker_semantic': 126, 'transport_response': 126}
+- health states:       {'degraded': 31, 'live': 200, 'unknown': 997, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 200, 'dns': 366, 'no_usable_address': 11, 'none': 380, 'protocol_valid': 72, 'tracker_semantic': 131, 'transport_response': 123}
 - observation depth:   median 49, deepest 53
 - sustained failures:  1005 (3+ observations, none successful)
 
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 198
+### common.txt -- 203
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  129 from the other categories and 69 more that measured live
+- why:  128 from the other categories and 75 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -158,7 +158,7 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: the maintainer's manual list, in their order, deduplicated against itself, never sorted and never ranked
 - why:  no input file exists yet (T-106); the renderer that preserves manual order is implemented and tested
 
-### stable.txt -- 129
+### stable.txt -- 128
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  129 qualified; deepest history is 53
+- why:  128 qualified; deepest history is 53
