@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-07T06:13:05Z
+generated_at: 2026-12-07T22:29:37Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 60828 across 1283 tracker(s)
+- health observations: 61020 across 1283 tracker(s)
 - never observed:      50
-- health states:       {'degraded': 30, 'live': 198, 'unknown': 1000, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 194, 'dns': 377, 'no_usable_address': 11, 'none': 381, 'protocol_valid': 74, 'tracker_semantic': 127, 'transport_response': 119}
+- health states:       {'degraded': 30, 'live': 192, 'unknown': 1006, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 193, 'dns': 385, 'no_usable_address': 11, 'none': 381, 'protocol_valid': 74, 'tracker_semantic': 121, 'transport_response': 118}
 - observation depth:   median 49, deepest 54
 - sustained failures:  1005 (3+ observations, none successful)
 
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 200
+### common.txt -- 193
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  129 from the other categories and 71 more that measured live
+- why:  128 from the other categories and 65 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -158,7 +158,7 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: the maintainer's manual list, in their order, deduplicated against itself, never sorted and never ranked
 - why:  no input file exists yet (T-106); the renderer that preserves manual order is implemented and tested
 
-### stable.txt -- 129
+### stable.txt -- 128
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  129 qualified; deepest history is 54
+- why:  128 qualified; deepest history is 54
