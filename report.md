@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-06T23:55:34Z
+generated_at: 2026-12-07T06:13:05Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -21,7 +21,7 @@ accepted data for it stands (RULES 3.10).
 
 - accepted trackers: 1333
 - rejected lines:    3
-- duplicates removed: 626 (265 removed)
+- duplicates removed: 628 (267 removed)
 
 ### Transport
 
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 60642 across 1283 tracker(s)
+- health observations: 60828 across 1283 tracker(s)
 - never observed:      50
-- health states:       {'degraded': 31, 'live': 197, 'unknown': 1000, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 197, 'dns': 373, 'no_usable_address': 11, 'none': 381, 'protocol_valid': 72, 'tracker_semantic': 128, 'transport_response': 121}
-- observation depth:   median 49, deepest 53
+- health states:       {'degraded': 30, 'live': 198, 'unknown': 1000, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 194, 'dns': 377, 'no_usable_address': 11, 'none': 381, 'protocol_valid': 74, 'tracker_semantic': 127, 'transport_response': 119}
+- observation depth:   median 49, deepest 54
 - sustained failures:  1005 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -161,4 +161,4 @@ matched nothing or the evidence it needs does not exist yet.
 ### stable.txt -- 129
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  129 qualified; deepest history is 53
+- why:  129 qualified; deepest history is 54
