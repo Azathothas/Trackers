@@ -118,7 +118,7 @@ https://tracker.shittyurl.org/announce
 https://tracker.shittyurl.org:443/announce
 https://tracker.vectahosting.eu/announce
 https://tracker.vectahosting.eu:443/announce
-https://tracker.zhuqiy.com:443/announce
+https://w.wwwww.wtf/announce
 https://w.wwwww.wtf:443/announce
 udp://109.201.134.183:80/announce
 udp://51.81.222.188:6969/announce
@@ -129,6 +129,7 @@ udp://93.158.213.92:1337/announce
 udp://93.158.213.92:6969/announce
 udp://admin.52ywp.com:6969/announce
 udp://anime-tracker.aruku.kro.kr:8081/announce
+udp://archive.torrentonline.cc:42069/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://coeus.torrentonline.cc:42069/announce
 udp://dht.bt251.com:6969/announce
@@ -150,6 +151,7 @@ udp://retracker01-msk-virt.corbina.net:80/announce
 udp://seedpeer.net:6969/announce
 udp://su-data.com:6969/announce
 udp://t.overflow.biz:6969/announce
+udp://t.zerg.pw:6969/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
 udp://torrentclub.space:6969/announce
 udp://torrents.artixlinux.org:6969/announce
