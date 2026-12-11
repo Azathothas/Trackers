@@ -73,7 +73,6 @@ https://1337.abcvg.info:443/announce
 https://bt.beatrice-raws.org/announce
 https://open.ftorrent.com:443/announce
 https://t.213891.xyz:443/announce
-https://torrent.ubuntu.com/announce
 https://tr.nyacat.pw/announce
 https://tr.nyacat.pw:443/announce
 https://tracker.7471.top:443/announce
