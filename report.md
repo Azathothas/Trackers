@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-11T08:53:54Z
+generated_at: 2026-12-12T02:09:42Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,25 +19,25 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1332
+- accepted trackers: 1331
 - rejected lines:    3
-- duplicates removed: 629 (268 removed)
+- duplicates removed: 624 (264 removed)
 
 ### Transport
 
 - http: 704
 - https: 246
-- udp: 372
+- udp: 371
 - wss: 10
 
 ### Network
 
-- clearnet: 1319
+- clearnet: 1318
 - i2p: 13
 
 ### Measurability
 
-- measurable from this vantage: 1309
+- measurable from this vantage: 1308
 - unmeasurable:                 23
 
 An unmeasurable tracker is one this vantage cannot reach at all
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 62065 across 1282 tracker(s)
-- never observed:      50
-- health states:       {'degraded': 26, 'live': 199, 'unknown': 1002, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 195, 'dns': 380, 'no_usable_address': 11, 'none': 377, 'protocol_valid': 74, 'tracker_semantic': 128, 'transport_response': 117}
+- health observations: 62253 across 1282 tracker(s)
+- never observed:      49
+- health states:       {'degraded': 26, 'live': 197, 'unknown': 1004, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 192, 'dns': 386, 'no_usable_address': 11, 'none': 378, 'protocol_valid': 75, 'tracker_semantic': 125, 'transport_response': 115}
 - observation depth:   median 50, deepest 54
 - sustained failures:  1001 (3+ observations, none successful)
 
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 200
+### common.txt -- 198
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  127 from the other categories and 73 more that measured live
+- why:  127 from the other categories and 71 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
