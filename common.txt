@@ -38,7 +38,6 @@ http://open.touki.ru:80/announce.php
 http://open.trackerlist.xyz/announce
 http://opentrackr.org:1337/announce
 http://proaudiotorrents.org/announce.php
-http://retracker.spark-rostov.ru/announce
 http://retracker01-msk-virt.corbina.net:80/announce
 http://sukebei.tracker.wf:8888/announce
 http://t.nyaatracker.com/announce
@@ -86,7 +85,6 @@ http://tracker3.dler.org:2710/announce
 http://tracker3.itzmx.com:6961/announce
 http://tracker3.itzmx.com:8080/announce
 http://tracker810.xyz:11450/announce
-http://www.genesis-sp.org:2710/announce
 http://www.thetradersden.org/forums/tracker/announce.php
 http://www.tribalmixes.com/announce.php
 http://www.tribalmixes.com:80/announce.php
@@ -106,6 +104,7 @@ https://t.zerg.pw/announce
 https://t.zerg.pw:443/announce
 https://t1.hloli.org/announce
 https://t1.hloli.org:443/announce
+https://torrent.ubuntu.com/announce
 https://torrent.ubuntu.com:443/announce
 https://tr.nyacat.pw/announce
 https://tr.nyacat.pw:443/announce
