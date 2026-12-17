@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-16T19:17:19Z
+generated_at: 2026-12-17T01:43:00Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -21,7 +21,7 @@ accepted data for it stands (RULES 3.10).
 
 - accepted trackers: 1335
 - rejected lines:    3
-- duplicates removed: 626 (265 removed)
+- duplicates removed: 629 (268 removed)
 
 ### Transport
 
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 63571 across 1283 tracker(s)
+- health observations: 63759 across 1283 tracker(s)
 - never observed:      52
-- health states:       {'degraded': 38, 'live': 197, 'unknown': 993, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 188, 'dns': 376, 'no_usable_address': 11, 'none': 380, 'protocol_valid': 76, 'tracker_semantic': 124, 'transport_response': 128}
+- health states:       {'degraded': 37, 'live': 197, 'unknown': 994, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 189, 'dns': 377, 'no_usable_address': 11, 'none': 378, 'protocol_valid': 75, 'tracker_semantic': 125, 'transport_response': 128}
 - observation depth:   median 51, deepest 55
 - sustained failures:  1001 (3+ observations, none successful)
 
