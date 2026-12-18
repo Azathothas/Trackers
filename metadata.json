@@ -1,15 +1,15 @@
 {
   "code_version": "0.1.0+norm1",
-  "count": 1335,
-  "dataset_digest": "sha256:298b86ff4b558c632bc4e926ec08542e43f8cf73d7f04d683cc8473f43b75d6d",
+  "count": 1334,
+  "dataset_digest": "sha256:a5b589de98046b40781ffcc71b9663e06d10f568c3bdfbcf59801c6f6758218d",
   "files": {
     "anime.txt": {
       "bytes": 39971,
       "digest": "sha256:65373014709000855c8ca087b68506c4f79d51b914d33d272c29b90570ad1d23"
     },
     "common.txt": {
-      "bytes": 7987,
-      "digest": "sha256:ee6815824e0d3b39fa2d0c6683d2251f90f783e72d13641cfa1212a76c09ade7"
+      "bytes": 7991,
+      "digest": "sha256:a7d0fc7cb48146306f27d7632d729f10d6342c15b895f42f99fea05d13d8c587"
     },
     "foss.txt": {
       "bytes": 0,
@@ -21,27 +21,27 @@
     },
     "report.md": {
       "bytes": 7506,
-      "digest": "sha256:c7dfb80ca75bfaac0b7bb2f1977d0bea9bcba75b172bdd89c64e1ce98033b2df"
+      "digest": "sha256:d3641b46226be7184b0fd8360e67ba3edcae603be7e54560018fb75fc53037a5"
     },
     "stable.txt": {
       "bytes": 4990,
       "digest": "sha256:83e5a9c1c148d8f7a0dc1fc0d1db95136b4f4d08c560ed73024b040787d208be"
     },
     "trackers_all.csv": {
-      "bytes": 283347,
-      "digest": "sha256:dbde3ce145b6e3d3b41882518191e4510b3beed0b59f681d679ac3e8fd4efd5a"
+      "bytes": 283155,
+      "digest": "sha256:b3c523effa022846963469648f10c4d8a4e16423c4bdaa32aaf95a5b5383b4e4"
     },
     "trackers_all.json": {
-      "bytes": 864023,
-      "digest": "sha256:f285d36d13b9aa91c5840cde0882e0b53c28c2d30a554b919da3378b0ec6026a"
+      "bytes": 863378,
+      "digest": "sha256:21785d5979cbb7bd3cb55a5a9a1eb8777794f2f4af3fee6027069ec5f8d16f67"
     },
     "trackers_all.txt": {
-      "bytes": 50598,
-      "digest": "sha256:dc93f5295ce4605109a3b0ce0cb572b40ca2f6d88a7763b9bbd32a674f1d3184"
+      "bytes": 50559,
+      "digest": "sha256:d862151388714b180c8ee508dd05da1630f5bcfaab4ee5321795d8fa4eae7885"
     }
   },
-  "generated_at": "2026-12-17T21:47:24Z",
-  "newest_observation": "2026-12-17T21:46:28Z",
+  "generated_at": "2026-12-18T03:56:19Z",
+  "newest_observation": "2026-12-18T03:55:24Z",
   "normalization_version": 1,
   "publish_interval_seconds": 10800,
   "schema": "schema.md, published beside this file",
