@@ -46,7 +46,6 @@ http://torrent-team.net:80/announce.php
 http://torrent.arjlover.net:2710/announce
 http://torrent.fedoraproject.org:6969/announce
 http://torrent.ubuntu.com:6969/announce
-http://tr.nyacat.pw/announce
 http://tr.nyacat.pw:80/announce
 http://tracker.23794.top:6969/announce
 http://tracker.ali213.net:8000/announce

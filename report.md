@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-20T11:38:40Z
+generated_at: 2026-12-20T16:50:20Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 66225 across 1281 tracker(s)
+- health observations: 66393 across 1281 tracker(s)
 - never observed:      51
-- health states:       {'degraded': 27, 'live': 190, 'unknown': 1009, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 193, 'dns': 390, 'no_usable_address': 11, 'none': 377, 'protocol_valid': 72, 'tracker_semantic': 121, 'transport_response': 117}
-- observation depth:   median 53, deepest 57
+- health states:       {'degraded': 30, 'live': 190, 'unknown': 1006, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 192, 'dns': 389, 'no_usable_address': 11, 'none': 376, 'protocol_valid': 72, 'tracker_semantic': 121, 'transport_response': 120}
+- observation depth:   median 54, deepest 57
 - sustained failures:  997 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 196
+### common.txt -- 195
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  126 from the other categories and 70 more that measured live
+- why:  125 from the other categories and 70 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -158,7 +158,7 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: the maintainer's manual list, in their order, deduplicated against itself, never sorted and never ranked
 - why:  no input file exists yet (T-106); the renderer that preserves manual order is implemented and tested
 
-### stable.txt -- 126
+### stable.txt -- 125
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  126 qualified; deepest history is 57
+- why:  125 qualified; deepest history is 57
