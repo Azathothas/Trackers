@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-21T14:14:18Z
+generated_at: 2026-12-21T22:23:21Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 66920 across 1281 tracker(s)
+- health observations: 67112 across 1281 tracker(s)
 - never observed:      52
-- health states:       {'degraded': 27, 'live': 191, 'unknown': 1008, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 191, 'dns': 390, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 74, 'tracker_semantic': 120, 'transport_response': 120}
-- observation depth:   median 54, deepest 57
+- health states:       {'degraded': 30, 'live': 191, 'unknown': 1005, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 191, 'dns': 385, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 74, 'tracker_semantic': 120, 'transport_response': 125}
+- observation depth:   median 54, deepest 58
 - sustained failures:  996 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -161,4 +161,4 @@ matched nothing or the evidence it needs does not exist yet.
 ### stable.txt -- 124
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  124 qualified; deepest history is 57
+- why:  124 qualified; deepest history is 58
