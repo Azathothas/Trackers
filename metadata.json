@@ -1,15 +1,15 @@
 {
   "code_version": "0.1.0+norm1",
-  "count": 1333,
-  "dataset_digest": "sha256:fb8c1a55af7893b600813414afca24713f2a829bd76b30c8bc140d9b03c9de6b",
+  "count": 1331,
+  "dataset_digest": "sha256:87f19fb3ef2d566eb7419e51c971bc77fb38db7f6df35feb38ef1081c4b95f50",
   "files": {
     "anime.txt": {
       "bytes": 39971,
       "digest": "sha256:65373014709000855c8ca087b68506c4f79d51b914d33d272c29b90570ad1d23"
     },
     "common.txt": {
-      "bytes": 7682,
-      "digest": "sha256:890b4ea0eb8d4f9412c23502fbf8dab0a00230f62d4d146cab1154f484e3f769"
+      "bytes": 7665,
+      "digest": "sha256:4eb1b90e16b062f6c951672525e7903f0ea4aca6082194eba3bec7cb3dc8f724"
     },
     "foss.txt": {
       "bytes": 0,
@@ -20,28 +20,28 @@
       "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "report.md": {
-      "bytes": 7506,
-      "digest": "sha256:d318f737894d969336b9b1590cb5c813428de865644b284db7bed44c57795619"
+      "bytes": 7505,
+      "digest": "sha256:15197afcb83dcddee41fbd65f99f9bc871ae84d1531563e51915a579a16bd773"
     },
     "stable.txt": {
-      "bytes": 4927,
-      "digest": "sha256:73e7b0bebaa49b2b201f112170a86d285a88b48ceb220d8d88844e3024e753a0"
+      "bytes": 4826,
+      "digest": "sha256:1702012241fb0c5fbd6edf5bec0a3c5ddebee946058adcaac6d37489827440b6"
     },
     "trackers_all.csv": {
-      "bytes": 283012,
-      "digest": "sha256:d05cea3e4fc67559677511df3561bf069545a109d1374751306fadb56ace8435"
+      "bytes": 282707,
+      "digest": "sha256:22a4eec03b1935f2afb0fb0aee327dd98fc97e22124fba76f585eb5c77755c15"
     },
     "trackers_all.json": {
-      "bytes": 862691,
-      "digest": "sha256:c857ff2ff3d7e998928b8d188da23b40fac52cf7ed43592d82d7295fe1117746"
+      "bytes": 861466,
+      "digest": "sha256:a16f9d8e773e823b729495be1a91834f39886b24aab644246c858dd93b32d8a8"
     },
     "trackers_all.txt": {
-      "bytes": 50517,
-      "digest": "sha256:c15ad1f8d9e528522334855bccf22c260f41abf8966ed363146c571b3a2fc2b5"
+      "bytes": 50448,
+      "digest": "sha256:0542cd9afc7164ae9c9b45cb876375f471fdffedfd07b7120eabb1ebe6a36bbe"
     }
   },
-  "generated_at": "2026-12-21T22:23:21Z",
-  "newest_observation": "2026-12-21T22:22:24Z",
+  "generated_at": "2026-12-22T05:33:23Z",
+  "newest_observation": "2026-12-22T05:32:33Z",
   "normalization_version": 1,
   "publish_interval_seconds": 10800,
   "schema": "schema.md, published beside this file",
