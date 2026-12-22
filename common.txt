@@ -1,4 +1,5 @@
 http://0123456789nonexistent.com/announce
+http://0d.kebhana.mx:443/announce
 http://1337.abcvg.info/announce
 http://1337.abcvg.info:80/announce
 http://207.241.226.111:6969/announce
@@ -63,11 +64,13 @@ http://tracker.edkj.club:6969/announce
 http://tracker.gcvchp.com:2710/announce
 http://tracker.gigatorrents.ws:2710/announce
 http://tracker.internetwarriors.net:1337/announce
+http://tracker.ipv6tracker.org:80/announce
 http://tracker.kali.org:6969/announce
 http://tracker.linkomanija.org:2710/announce
 http://tracker.lintk.me:2710/announce
 http://tracker.minglong.org:8080/announce
 http://tracker.novaopcj.eu.org:6969/announce
+http://tracker.nucozer-tracker.ml:2710/announce
 http://tracker.opentrackr.org:1337/announce
 http://tracker.openzim.org/announce
 http://tracker.pussytorrents.org:3000/announce
@@ -78,6 +81,7 @@ http://tracker.shittyurl.org:80/announce
 http://tracker.torrentbytes.net/announce.php
 http://tracker.trancetraffic.com/announce.php
 http://tracker.trancetraffic.com:80/announce.php
+http://tracker.vanitycore.co:6969/announce
 http://tracker.xdvdz.com:2710/announce
 http://tracker.zhuqiy.dgj055.icu:80/announce
 http://tracker1.itzmx.com:8080/announce
