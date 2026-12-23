@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-23T01:02:10Z
+generated_at: 2026-12-23T09:33:54Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,25 +19,25 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1332
+- accepted trackers: 1331
 - rejected lines:    3
-- duplicates removed: 620 (259 removed)
+- duplicates removed: 622 (262 removed)
 
 ### Transport
 
 - http: 703
 - https: 246
-- udp: 373
+- udp: 372
 - wss: 10
 
 ### Network
 
-- clearnet: 1319
+- clearnet: 1318
 - i2p: 13
 
 ### Measurability
 
-- measurable from this vantage: 1309
+- measurable from this vantage: 1308
 - unmeasurable:                 23
 
 An unmeasurable tracker is one this vantage cannot reach at all
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 67817 across 1280 tracker(s)
-- never observed:      52
+- health observations: 68005 across 1280 tracker(s)
+- never observed:      51
 - health states:       {'degraded': 30, 'live': 198, 'unknown': 997, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 196, 'dns': 375, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 75, 'tracker_semantic': 126, 'transport_response': 122}
+- measurement rungs:   {'connected': 195, 'dns': 377, 'no_usable_address': 11, 'none': 374, 'protocol_valid': 74, 'tracker_semantic': 127, 'transport_response': 122}
 - observation depth:   median 54, deepest 59
 - sustained failures:  996 (3+ observations, none successful)
 
