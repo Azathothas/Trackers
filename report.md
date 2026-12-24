@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-23T18:39:43Z
+generated_at: 2026-12-24T01:10:01Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,25 +19,25 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1331
+- accepted trackers: 1332
 - rejected lines:    3
-- duplicates removed: 622 (262 removed)
+- duplicates removed: 623 (262 removed)
 
 ### Transport
 
 - http: 703
 - https: 246
-- udp: 372
+- udp: 373
 - wss: 10
 
 ### Network
 
-- clearnet: 1318
+- clearnet: 1319
 - i2p: 13
 
 ### Measurability
 
-- measurable from this vantage: 1308
+- measurable from this vantage: 1309
 - unmeasurable:                 23
 
 An unmeasurable tracker is one this vantage cannot reach at all
@@ -80,12 +80,12 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 68186 across 1280 tracker(s)
-- never observed:      51
-- health states:       {'degraded': 30, 'live': 200, 'unknown': 995, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 195, 'dns': 377, 'no_usable_address': 11, 'none': 374, 'protocol_valid': 75, 'tracker_semantic': 128, 'transport_response': 120}
-- observation depth:   median 54, deepest 59
-- sustained failures:  996 (3+ observations, none successful)
+- health observations: 68374 across 1280 tracker(s)
+- never observed:      52
+- health states:       {'degraded': 29, 'live': 201, 'unknown': 995, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 196, 'dns': 374, 'no_usable_address': 11, 'none': 376, 'protocol_valid': 74, 'tracker_semantic': 130, 'transport_response': 119}
+- observation depth:   median 55, deepest 59
+- sustained failures:  994 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
 dead needs 3 observations of one tracker and the state machine is
@@ -146,7 +146,7 @@ matched nothing or the evidence it needs does not exist yet.
 ### common.txt -- 201
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  121 from the other categories and 80 more that measured live
+- why:  120 from the other categories and 81 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -158,7 +158,7 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: the maintainer's manual list, in their order, deduplicated against itself, never sorted and never ranked
 - why:  no input file exists yet (T-106); the renderer that preserves manual order is implemented and tested
 
-### stable.txt -- 121
+### stable.txt -- 120
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  121 qualified; deepest history is 59
+- why:  120 qualified; deepest history is 59

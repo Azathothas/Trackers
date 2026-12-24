@@ -33,11 +33,13 @@ http://ehtracker.org/1226599/1080494xo5eXcwFOBq/announce
 http://ehtracker.org/2496841/announce
 http://ehtracker.org/2541477/announce
 http://ehtracker.org/2566145/1159106xUfsJkT9Btg/announce
+http://home.yxgz.club:6969/announce
 http://nyaa.tracker.wf:7777/announce
 http://open.touki.ru/announce
 http://open.touki.ru/announce.php
 http://open.touki.ru:80/announce.php
 http://open.trackerlist.xyz/announce
+http://open.trackerlist.xyz:80/announce
 http://opentrackr.org:1337/announce
 http://retracker01-msk-virt.corbina.net:80/announce
 http://sukebei.tracker.wf:8888/announce
@@ -49,7 +51,6 @@ http://torrent-team.net:80/announce.php
 http://torrent.arjlover.net:2710/announce
 http://torrent.fedoraproject.org:6969/announce
 http://torrent.ubuntu.com:6969/announce
-http://tr.nyacat.pw:80/announce
 http://tracker.23794.top:6969/announce
 http://tracker.ali213.net:8000/announce
 http://tracker.ali213.net:8080/announce
@@ -89,7 +90,6 @@ http://tracker2.dler.org/announce
 http://tracker2.dler.org:80/announce
 http://tracker2.itzmx.com:6961/announce
 http://tracker3.dler.org:2710/announce
-http://tracker3.itzmx.com:6961/announce
 http://tracker3.itzmx.com:8080/announce
 http://www.thetradersden.org/forums/tracker/announce.php
 http://www.tribalmixes.com/announce.php
@@ -104,6 +104,7 @@ https://004430.xyz:443/announce
 https://1337.abcvg.info/announce
 https://1337.abcvg.info:443/announce
 https://bt.beatrice-raws.org/announce
+https://edgev.duckdns.org:443/announce
 https://open.ftorrent.com:443/announce
 https://t.213891.xyz:443/announce
 https://t.zerg.pw/announce
@@ -163,7 +164,6 @@ udp://t.zerg.pw:6969/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
 udp://torrentclub.space:6969/announce
 udp://torrents.artixlinux.org:6969/announce
-udp://tr3.ysagin.top:2715/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.anirena.com:80/announce
 udp://tracker-udp.gbitt.info:80/announce
@@ -181,6 +181,7 @@ udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:80/announce
 udp://tracker.ilibr.org:6969/announce
 udp://tracker.internetwarriors.net:1337/announce
+udp://tracker.iperson.xyz:6969/announce
 udp://tracker.ixuexi.click:6969/announce
 udp://tracker.nyaa.net:6969/announce
 udp://tracker.nyaa.vc:6969/announce
@@ -196,6 +197,5 @@ udp://tracker.tryhackx.org:6969/announce
 udp://tracker.wildkat.net:6969/announce
 udp://tracker2.dler.com:80/announce
 udp://tracker2.dler.org:80/announce
-udp://tracker3.itzmx.com:6961/announce
 udp://v2.iperson.xyz:6969/announce
 udp://whybother.torrentonline.cc:42069/announce
