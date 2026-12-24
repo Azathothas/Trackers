@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-24T09:50:52Z
+generated_at: 2026-12-24T18:18:45Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 68551 across 1280 tracker(s)
+- health observations: 68737 across 1280 tracker(s)
 - never observed:      52
-- health states:       {'degraded': 30, 'live': 200, 'unknown': 995, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 199, 'dns': 372, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 74, 'tracker_semantic': 129, 'transport_response': 120}
+- health states:       {'degraded': 29, 'live': 199, 'unknown': 997, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 198, 'dns': 374, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 74, 'tracker_semantic': 128, 'transport_response': 120}
 - observation depth:   median 55, deepest 59
 - sustained failures:  994 (3+ observations, none successful)
 
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 200
+### common.txt -- 199
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  120 from the other categories and 80 more that measured live
+- why:  120 from the other categories and 79 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
