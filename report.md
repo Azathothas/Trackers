@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-25T09:53:48Z
+generated_at: 2026-12-25T18:19:40Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,26 +19,26 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1334
+- accepted trackers: 1336
 - rejected lines:    3
-- duplicates removed: 628 (266 removed)
+- duplicates removed: 626 (263 removed)
 
 ### Transport
 
-- http: 704
+- http: 705
 - https: 246
-- udp: 374
+- udp: 375
 - wss: 10
 
 ### Network
 
 - clearnet: 1321
-- i2p: 13
+- i2p: 15
 
 ### Measurability
 
 - measurable from this vantage: 1311
-- unmeasurable:                 23
+- unmeasurable:                 25
 
 An unmeasurable tracker is one this vantage cannot reach at all
 (no IPv6 egress; i2p/yggdrasil/onion need routers; ws/wss unverified).
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 69145 across 1281 tracker(s)
-- never observed:      53
-- health states:       {'degraded': 29, 'live': 204, 'unknown': 993, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 200, 'dns': 368, 'no_usable_address': 11, 'none': 376, 'protocol_valid': 75, 'tracker_semantic': 132, 'transport_response': 119}
-- observation depth:   median 55, deepest 60
+- health observations: 69333 across 1281 tracker(s)
+- never observed:      55
+- health states:       {'degraded': 31, 'live': 202, 'unknown': 993, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 200, 'dns': 370, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 73, 'tracker_semantic': 130, 'transport_response': 122}
+- observation depth:   median 56, deepest 60
 - sustained failures:  993 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 204
+### common.txt -- 202
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  120 from the other categories and 84 more that measured live
+- why:  120 from the other categories and 82 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 

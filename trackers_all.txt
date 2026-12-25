@@ -699,6 +699,7 @@ http://opentracker.dg2.i2p:80/a
 http://opentracker.fattydove.i2p:80/a
 http://opentracker.r4sas.i2p:80/a
 http://opentracker.skank.i2p:80/a
+http://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p:80/announce
 http://tracker.insulaocculta.i2p:80/a
 http://trackergjmjgh6jfqjf5db6wagbgmfh3gp2msej7z4tpdjo5cuya.b32.i2p:80/announce
 http://yet-another-public-tracker.i2p:80/announce
@@ -1321,6 +1322,7 @@ udp://yuptracker.gaijinent.com:27022/announce
 udp://zecircle.xyz:6969/announce
 udp://opentracker.dg2.i2p:6969/a
 udp://opentracker.skank.i2p:6969/a
+udp://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p:6969/announce
 udp://tracker.insulaocculta.i2p:6969/a
 wss://open.ftorrent.com:443
 wss://qot.abiir.top:443/announce
