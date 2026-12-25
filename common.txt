@@ -43,6 +43,7 @@ http://open.trackerlist.xyz:80/announce
 http://opentrackr.org:1337/announce
 http://retracker.spark-rostov.ru/announce
 http://retracker01-msk-virt.corbina.net:80/announce
+http://share.hkg-fansub.info/announce.php
 http://sukebei.tracker.wf:8888/announce
 http://t.nyaatracker.com/announce
 http://t.nyaatracker.com:80/announce
@@ -87,6 +88,7 @@ http://tracker.trancetraffic.com/announce.php
 http://tracker.trancetraffic.com:80/announce.php
 http://tracker.vanitycore.co:6969/announce
 http://tracker.xdvdz.com:2710/announce
+http://tracker.xiaoduola.xyz:6969/announce
 http://tracker.zhuqiy.dgj055.icu:80/announce
 http://tracker2.dler.org/announce
 http://tracker2.dler.org:80/announce
@@ -167,6 +169,7 @@ udp://tracker-udp.anirena.com:80/announce
 udp://tracker-udp.gbitt.info:80/announce
 udp://tracker.auctor.tv:6969/announce
 udp://tracker.bittor.pw:1337/announce
+udp://tracker.bluefrog.pw:2710/announce
 udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
 udp://tracker.dler.com:6969/announce
