@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-27T19:26:37Z
+generated_at: 2026-12-28T00:35:00Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,25 +19,25 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1334
+- accepted trackers: 1335
 - rejected lines:    3
-- duplicates removed: 624 (263 removed)
+- duplicates removed: 625 (263 removed)
 
 ### Transport
 
 - http: 705
 - https: 246
-- udp: 373
+- udp: 374
 - wss: 10
 
 ### Network
 
-- clearnet: 1319
+- clearnet: 1320
 - i2p: 15
 
 ### Measurability
 
-- measurable from this vantage: 1309
+- measurable from this vantage: 1310
 - unmeasurable:                 25
 
 An unmeasurable tracker is one this vantage cannot reach at all
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 70646 across 1281 tracker(s)
-- never observed:      53
-- health states:       {'degraded': 28, 'live': 195, 'unknown': 1003, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 195, 'dns': 383, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 75, 'tracker_semantic': 123, 'transport_response': 119}
-- observation depth:   median 56, deepest 61
+- health observations: 70838 across 1281 tracker(s)
+- never observed:      54
+- health states:       {'degraded': 32, 'live': 196, 'unknown': 998, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 196, 'dns': 376, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 75, 'tracker_semantic': 124, 'transport_response': 124}
+- observation depth:   median 56, deepest 62
 - sustained failures:  993 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 196
+### common.txt -- 197
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  120 from the other categories and 76 more that measured live
+- why:  122 from the other categories and 75 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -158,7 +158,7 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: the maintainer's manual list, in their order, deduplicated against itself, never sorted and never ranked
 - why:  no input file exists yet (T-106); the renderer that preserves manual order is implemented and tested
 
-### stable.txt -- 120
+### stable.txt -- 122
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  120 qualified; deepest history is 61
+- why:  122 qualified; deepest history is 62
