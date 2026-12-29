@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-29T05:55:28Z
+generated_at: 2026-12-29T14:33:25Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,26 +19,26 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1335
+- accepted trackers: 1340
 - rejected lines:    3
-- duplicates removed: 625 (264 removed)
+- duplicates removed: 628 (264 removed)
 
 ### Transport
 
-- http: 705
+- http: 707
 - https: 246
-- udp: 374
-- wss: 10
+- udp: 376
+- wss: 11
 
 ### Network
 
-- clearnet: 1320
-- i2p: 15
+- clearnet: 1323
+- i2p: 17
 
 ### Measurability
 
-- measurable from this vantage: 1310
-- unmeasurable:                 25
+- measurable from this vantage: 1312
+- unmeasurable:                 28
 
 An unmeasurable tracker is one this vantage cannot reach at all
 (no IPv6 egress; i2p/yggdrasil/onion need routers; ws/wss unverified).
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 71404 across 1281 tracker(s)
-- never observed:      54
-- health states:       {'degraded': 27, 'live': 197, 'unknown': 1002, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 193, 'dns': 383, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 77, 'tracker_semantic': 123, 'transport_response': 119}
+- health observations: 71592 across 1281 tracker(s)
+- never observed:      59
+- health states:       {'degraded': 26, 'live': 196, 'unknown': 1004, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 193, 'dns': 384, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 77, 'tracker_semantic': 122, 'transport_response': 119}
 - observation depth:   median 57, deepest 63
 - sustained failures:  993 (3+ observations, none successful)
 
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 197
+### common.txt -- 196
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  122 from the other categories and 75 more that measured live
+- why:  122 from the other categories and 74 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
