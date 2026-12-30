@@ -1,3 +1,4 @@
+http://004430.xyz:80/announce
 http://1337.abcvg.info/announce
 http://1337.abcvg.info:80/announce
 http://207.241.226.111:6969/announce
@@ -16,7 +17,6 @@ http://bt.edwardk.info:6767/announce
 http://bt.edwardk.info:6969/announce
 http://bt.edwardk.info:12891/announce
 http://bt.edwardk.info:63124/announce
-http://bt.poletracker.org:2710/announce
 http://bt.zlofenix.org:81/announce
 http://bt1.archive.org:6969/announce
 http://bt2.archive.org:6969/announce
@@ -35,7 +35,6 @@ http://open.touki.ru/announce
 http://open.touki.ru/announce.php
 http://open.touki.ru:80/announce.php
 http://opentrackr.org:1337/announce
-http://retracker.spark-rostov.ru/announce
 http://retracker.spark-rostov.ru:80/announce
 http://retracker01-msk-virt.corbina.net:80/announce
 http://sukebei.tracker.wf:8888/announce
@@ -93,6 +92,7 @@ http://www.xwt-classics.net/announce.php
 http://www.xwt-classics.net:80/announce.php
 http://xtremewrestlingtorrents.net/announce.php
 http://xtremewrestlingtorrents.net:80/announce.php
+https://004430.xyz:443/announce
 https://1337.abcvg.info/announce
 https://1337.abcvg.info:443/announce
 https://bt.beatrice-raws.org/announce

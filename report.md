@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-30T04:56:36Z
+generated_at: 2026-12-30T13:40:41Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -80,10 +80,10 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 71961 across 1281 tracker(s)
+- health observations: 72139 across 1281 tracker(s)
 - never observed:      59
-- health states:       {'degraded': 25, 'live': 195, 'unknown': 1006, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 194, 'dns': 380, 'no_usable_address': 11, 'none': 375, 'protocol_valid': 76, 'tracker_semantic': 122, 'transport_response': 123}
+- health states:       {'degraded': 24, 'live': 195, 'unknown': 1007, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 191, 'dns': 384, 'no_usable_address': 11, 'none': 374, 'protocol_valid': 76, 'tracker_semantic': 122, 'transport_response': 123}
 - observation depth:   median 57, deepest 63
 - sustained failures:  993 (3+ observations, none successful)
 
