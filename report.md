@@ -1,6 +1,6 @@
 # Run report
 
-generated_at: 2026-12-31T04:59:56Z
+generated_at: 2026-12-31T13:54:15Z
 code_version: 0.1.0+norm1
 
 ## Sources
@@ -19,7 +19,7 @@ accepted data for it stands (RULES 3.10).
 
 ## Dataset
 
-- accepted trackers: 1342
+- accepted trackers: 1343
 - rejected lines:    3
 - duplicates removed: 629 (264 removed)
 
@@ -27,17 +27,17 @@ accepted data for it stands (RULES 3.10).
 
 - http: 707
 - https: 247
-- udp: 377
+- udp: 378
 - wss: 11
 
 ### Network
 
-- clearnet: 1325
+- clearnet: 1326
 - i2p: 17
 
 ### Measurability
 
-- measurable from this vantage: 1314
+- measurable from this vantage: 1315
 - unmeasurable:                 28
 
 An unmeasurable tracker is one this vantage cannot reach at all
@@ -80,11 +80,11 @@ counted separately above, which is the number that matters.
 
 ## Health
 
-- health observations: 72493 across 1281 tracker(s)
-- never observed:      61
-- health states:       {'degraded': 26, 'live': 190, 'unknown': 1010, 'unmeasurable': 55}
-- measurement rungs:   {'connected': 196, 'dns': 381, 'no_usable_address': 11, 'none': 373, 'protocol_valid': 72, 'tracker_semantic': 121, 'transport_response': 127}
-- observation depth:   median 58, deepest 63
+- health observations: 72685 across 1281 tracker(s)
+- never observed:      62
+- health states:       {'degraded': 26, 'live': 196, 'unknown': 1004, 'unmeasurable': 55}
+- measurement rungs:   {'connected': 199, 'dns': 372, 'no_usable_address': 11, 'none': 372, 'protocol_valid': 72, 'tracker_semantic': 127, 'transport_response': 128}
+- observation depth:   median 58, deepest 64
 - sustained failures:  993 (3+ observations, none successful)
 
 ⛔ A tracker that did not answer is `unknown`, never `dead`: saying
@@ -143,10 +143,10 @@ matched nothing or the evidence it needs does not exist yet.
 - rule: provenance from a source the registry classifies `anime`
 - why:  1074 contributed by desirefire_all
 
-### common.txt -- 191
+### common.txt -- 197
 
 - rule: the other categories merged and deduplicated, plus every tracker whose most recent observation was `live`
-- why:  122 from the other categories and 69 more that measured live
+- why:  122 from the other categories and 75 more that measured live
 
 ### foss.txt -- 0 (evidence absent)
 
@@ -161,4 +161,4 @@ matched nothing or the evidence it needs does not exist yet.
 ### stable.txt -- 122
 
 - rule: at least 5 observations and a success rate of 0.95 or better, measured
-- why:  122 qualified; deepest history is 63
+- why:  122 qualified; deepest history is 64
